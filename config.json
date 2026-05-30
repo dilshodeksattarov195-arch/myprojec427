@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "helperverify",
+        "uuid": 3266977,
+        "checksum": "my89wn"
+    },
+    "settings": {
+        "retries": 3,
+        "enabled": false,
+        "mode": "production"
+    }
+}
